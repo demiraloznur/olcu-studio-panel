@@ -4,7 +4,9 @@
 
 > ölçü studio kurgusal bir firmadır; bu panel bir portfolyo projesidir. Örnek veriler uydurmadır.
 
-![Proje listesi](docs/ekran-goruntuleri/liste.png)
+![Demo: yönetici hesabıyla giriş, proje arama, proje detayı ve özet sayfası](docs/demo.gif)
+
+*Yönetici hesabıyla giriş → "Nilüfer" araması → proje detayı → özet sayfası. Uygulama bir sunucu ve SQL Server veri tabanı gerektirdiği için canlı demo yerine yerelde kaydedildi.*
 
 | Giriş | Proje detayı | Özet | Telefonda |
 |---|---|---|---|
